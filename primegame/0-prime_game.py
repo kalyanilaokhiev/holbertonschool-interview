@@ -3,6 +3,7 @@
 
 
 def isWinner(x, nums):
+    """Determine the winner of prime game across x rounds."""
     # less that 0 or 0 is not a prime
     if not nums or x <= 0:
         return None
